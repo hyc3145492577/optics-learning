@@ -1,0 +1,7 @@
+# Install a CUDA-enabled PyTorch build appropriate for the local system.
+# The verified run used PyTorch 2.14.1+cu130.
+torch
+torchfdtd==1.4.0
+numpy
+scipy
+matplotlib

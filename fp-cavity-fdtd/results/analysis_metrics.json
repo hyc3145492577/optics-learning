@@ -1,0 +1,29 @@
+{
+  "fdtd_centers_nm": [
+    1360.6696888001934,
+    1449.3896676953793,
+    1550.1212979369468,
+    1666.2307761663826
+  ],
+  "resonance_frequencies_thz": [
+    220.3271377819476,
+    206.8404823643381,
+    193.39935423053225,
+    179.92253071315494
+  ],
+  "frequency_gaps_thz": [
+    13.486655417609512,
+    13.441128133805847,
+    13.476823517377312
+  ],
+  "mean_frequency_gap_thz": 13.468202356264223,
+  "std_frequency_gap_thz": 0.019560618716155696,
+  "ideal_empty_cavity_fsr_thz_at_1550nm": 16.117874086021505,
+  "ideal_empty_cavity_fsr_nm_at_1550nm": 129.16666666666666,
+  "time_step_fs": 0.046701355867643735,
+  "total_physical_time_ps": 5.604162704117249,
+  "spectrum_rmse": 0.028470065423206663,
+  "spectrum_mae": 0.007523787328212801,
+  "spectrum_max_difference": 0.3049791653613151,
+  "spectrum_max_difference_wavelength_nm": 1361.5
+}

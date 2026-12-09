@@ -1,0 +1,127 @@
+{
+  "model": {
+    "method": "2D Ez FDTD with periodic y boundaries; equivalent to normal-incidence multilayer",
+    "backend": "cuda",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "mesh_nm": 20.0,
+    "time_steps": 120000,
+    "cavity_length_um": 9.3,
+    "cavity_index": 1.0,
+    "high_index": 3.48,
+    "low_index": 1.44,
+    "dbr_pairs_per_mirror": 2,
+    "design_wavelength_nm": 1550.0,
+    "quarter_wave_high_nm": 111.35057471264369,
+    "quarter_wave_low_nm": 269.0972222222223,
+    "wavelength_scan_nm": [
+      1350.0,
+      1750.0
+    ],
+    "wavelength_samples": 801
+  },
+  "runtime_seconds": {
+    "cavity": 21.758603000023868,
+    "empty_reference": 22.953577899985248
+  },
+  "fdtd_resonances": [
+    {
+      "center_nm": 1360.6696888001934,
+      "fwhm_nm": 3.8383271618532224,
+      "Q": 354.4954954134849,
+      "peak_transmission": 0.9998507180302562,
+      "residual_rms": 0.0008780264088182299
+    },
+    {
+      "center_nm": 1449.3896676953793,
+      "fwhm_nm": 3.777580098365463,
+      "Q": 383.68204775393696,
+      "peak_transmission": 1.000087276277918,
+      "residual_rms": 0.00028508511450685254
+    },
+    {
+      "center_nm": 1550.1212979369468,
+      "fwhm_nm": 3.991504719241117,
+      "Q": 388.3551209308511,
+      "peak_transmission": 1.0000685030915477,
+      "residual_rms": 0.00011041266277002263
+    },
+    {
+      "center_nm": 1666.2307761663826,
+      "fwhm_nm": 4.48807933422684,
+      "Q": 371.2569792292729,
+      "peak_transmission": 1.0000575956767324,
+      "residual_rms": 0.000357099015709455
+    }
+  ],
+  "tmm_resonances": [
+    {
+      "center_nm": 1359.9166507523626,
+      "fwhm_nm": 3.415499441361247,
+      "Q": 398.16040789934016,
+      "peak_transmission": 0.9999996968718169,
+      "residual_rms": 0.0002673648353103281
+    },
+    {
+      "center_nm": 1449.0578058993424,
+      "fwhm_nm": 3.5961887638454124,
+      "Q": 402.94264318591047,
+      "peak_transmission": 1.000079824796778,
+      "residual_rms": 0.00013402477505670664
+    },
+    {
+      "center_nm": 1550.0026124764904,
+      "fwhm_nm": 4.025434073657514,
+      "Q": 385.05229103607115,
+      "peak_transmission": 1.0000742597664736,
+      "residual_rms": 0.0003643987863731875
+    },
+    {
+      "center_nm": 1666.0649307782953,
+      "fwhm_nm": 4.753991105440851,
+      "Q": 350.45604710356236,
+      "peak_transmission": 1.0000756826656614,
+      "residual_rms": 0.0006353810177858108
+    }
+  ],
+  "fdtd_fsr_nm_between_adjacent": [
+    88.71997889518593,
+    100.73163024156747,
+    116.10947822943581
+  ],
+  "comparisons": [
+    {
+      "fdtd_center_nm": 1360.6696888001934,
+      "tmm_center_nm": 1359.9166507523626,
+      "center_difference_nm": 0.7530380478308416,
+      "fdtd_Q": 354.4954954134849,
+      "tmm_Q": 398.16040789934016
+    },
+    {
+      "fdtd_center_nm": 1449.3896676953793,
+      "tmm_center_nm": 1449.0578058993424,
+      "center_difference_nm": 0.33186179603694654,
+      "fdtd_Q": 383.68204775393696,
+      "tmm_Q": 402.94264318591047
+    },
+    {
+      "fdtd_center_nm": 1550.1212979369468,
+      "tmm_center_nm": 1550.0026124764904,
+      "center_difference_nm": 0.1186854604563905,
+      "fdtd_Q": 388.3551209308511,
+      "tmm_Q": 385.05229103607115
+    },
+    {
+      "fdtd_center_nm": 1666.2307761663826,
+      "tmm_center_nm": 1666.0649307782953,
+      "center_difference_nm": 0.1658453880872912,
+      "fdtd_Q": 371.2569792292729,
+      "tmm_Q": 350.45604710356236
+    }
+  ],
+  "max_absolute_spectrum_difference": 0.3049791653613151,
+  "transmission_range_fdtd": [
+    0.0031777921511228803,
+    0.9965585674871849
+  ],
+  "scope": "Lossless nondispersive numerical demonstration, not an experimental measurement."
+}
