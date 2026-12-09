@@ -1,0 +1,17 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local simulation scratch files
+*.tmp
+*.log
+
+# Large local software environments are intentionally excluded.
+mamba/
+pip-cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
